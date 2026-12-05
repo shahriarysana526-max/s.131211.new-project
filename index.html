@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کتاب‌لند | فروشگاه کتاب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>:books: کتاب‌لند</h2>
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#books">کتاب‌ها</a>
+        <a href="#about">درباره ما</a>
+    </nav>
+    <button onclick="toggleCart()">🛒 سبد خرید <span id="cart-count">۰</span></button>
+</header>
+
+<section class="hero" id="home">
+    <h1>به دنیای کتاب‌ها خوش آمدید</h1>
+    <p>کتاب مورد علاقه‌ات را همین‌جا پیدا کن</p>
+    <a href="#books">مشاهده کتاب‌ها</a>
+</section>
+
+<section class="search">
+    <input id="search-input" type="text"
+    placeholder="نام کتاب یا نویسنده را جستجو کن...">
+</section>
+
+<section id="books">
+    <h2>:book: کتاب‌های فروشگاه</h2>
+    <div id="categories"></div>
+    <div class="books-container" id="books-container"></div>
+</section>
+
+<section id="cart-section">
+    <h2>🛒 سبد خرید</h2>
+    <div id="cart-items">سبد خرید خالی است.</div>
+    <h3>مبلغ کل: <span id="total-price">۰ تومان</span></h3>
+    <button onclick="checkout()">ثبت سفارش</button>
+</section>
+
+<section id="about">
+    <h2>درباره کتاب‌لند</h2>
+    <p>اینجا دنیایی از کتاب‌ها برای علاقه‌مندان به مطالعه است.</p>
+</section>
+
+<footer>
+    <h3>کتاب‌لند :books:</h3>
+    <p>هر کتاب، یک دنیای تازه</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کتاب‌فروشی من</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>:books: کتاب‌فروشی من</h1>
+  <p>دنیایی از کتاب‌های جذاب</p>
+  <div class="cart-info">
+    🛒 سبد خرید: <span id="cart-count">۰</span>
+  </div>
+</header>
+
+<nav>
+  <a href="#home">خانه</a>
+  <a href="#books">کتاب‌ها</a>
+  <a href="#cart">سبد خرید</a>
+  <a href="#about">درباره ما</a>
+</nav>
+
+<main id="home">
+  <section class="hero">
+    <h2>کتاب مورد علاقه‌ات را پیدا کن!</h2>
+    <p>به دنیای بی‌انتهای کتاب‌ها خوش آمدی.</p>
+  </section>
+<section id="books">
+    <h2>کتاب‌های فروشگاه</h2>
+
+    <input
+      type="text"
+      id="search-input"
+      placeholder="نام کتاب یا نویسنده را جست‌وجو کن..."
+    >
+
+    <select id="category-filter">
+      <option value="all">همه دسته‌بندی‌ها</option>
+      <option value="رمان">رمان</option>
+      <option value="علمی">علمی</option>
+      <option value="تخیلی">تخیلی</option>
+      <option value="روانشناسی">روانشناسی</option>
+    </select>
+
+    <div id="book-list" class="book-list"></div>
+  </section>
+
+  <section id="cart">
+    <h2>🛒 سبد خرید</h2>
+    <div id="cart-items"></div>
+
+    <h3>
+      مجموع قیمت:
+      <span id="total-price">۰</span>
+      تومان
+    </h3>
+
+    <button id="order-button">ثبت سفارش</button>
+  </section>
+<section id="about">
+    <h2>درباره ما</h2>
+    <p>
+      این فروشگاه برای علاقه‌مندان به کتاب طراحی شده است.
+      کتاب مورد علاقه‌ات را انتخاب کن و از مطالعه لذت ببر.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>تمام حقوق برای کتاب‌فروشی من محفوظ است.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
